@@ -20,7 +20,30 @@ A celestial-inspired bookmark featuring stars, printed onto tulle. I started wit
 - [Project video](https://www.instagram.com/reel/DeezNMwhL9o/)
 - [Model files](models/bookmark/)
 
-More models are in progress and will be posted soon! Follow [Crafts Experiments on Instagram](https://www.instagram.com/madebymarichka/) for sneak peeks and updates.
+### Name Tags
+
+<img src="images/nametags/nametags.png" alt="Gold leaf-patterned name tags printed on sheer organza" width="360">
+
+Name tags that combine a 3D printed frame with organza in different colors. The sheer fabric adds a colorful backdrop to the printed design. This project explores organza as another fabric for printing, alongside the tulle used in the bookmark.
+
+The STL provides a frame without text for you to personalize; a `.3mf` project file is also included.
+
+- [Project video 1](https://www.instagram.com/madebymarichka/reel/Df7p0JbBZi0/)
+- [Project video 2](https://www.instagram.com/madebymarichka/reel/DfpmRYrhD3M/)
+- [Model files](models/nametags/) · [STL frame without text](models/nametags/nametag_notextframe.stl) · [3MF project](models/nametags/nametag_frame.3mf)
+
+### Gift Box
+
+<img src="images/giftbox/giftbox.png" alt="Three illuminated gift boxes with decorative printed patterns and colorful organza" width="500">
+
+A lace-inspired gift box combining 3D printed details with sheer organza. I experimented with different organza colors to change the look of the finished box, pairing the fabric with the decorative printed pattern. Add a ribbon or hanging loop to use it as a Christmas tree ornament, or place battery-powered LED lights inside for a glowing decoration. Use LEDs only; keep the fabric and plastic away from candles and hot bulbs.
+
+Both an STL model and a `.3mf` project file are included so you can try your own color combinations.
+
+- [Project video](https://www.instagram.com/madebymarichka/reel/DfVDvsEhXGr/)
+- [Model files](models/giftbox/) · [STL model](models/giftbox/lace_gift_box.stl) · [3MF project](models/giftbox/lace_gift_box.3mf)
+
+More experiments are on the way! Follow [Crafts Experiments on Instagram](https://www.instagram.com/madebymarichka/) for sneak peeks and updates.
 
 ## Instructions
 
